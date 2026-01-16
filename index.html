@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiteName – Verified Coupon Codes & Promo Deals (2026)</title>
+    <meta
+      name="description"
+      content="Find verified coupon codes and promo deals for 2026. Save up to 70% at top stores. Updated daily. 100% free. Copy codes instantly!"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+      <span>✓</span>
+      <span id="toast-message">Code copied to clipboard!</span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-container">
+        <a href="#" class="logo">
+          <span class="logo-icon">%</span>
+          SiteName
+        </a>
+
+        <div class="search-container">
+          <div class="search-box">
+            <svg
+              class="search-icon"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search stores or categories..."
+            />
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <a href="#categories" class="nav-link">Categories</a>
+          <a href="#stores" class="nav-link">Stores</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+        </nav>
+
+        <button class="mobile-menu-toggle">☰</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-badge">
+          <span>✨</span>
+          <span>2,847 Active Coupons • Updated Daily</span>
+        </div>
+
+        <h1>
+          Save Big on Every Purchase –
+          <span class="hero-gradient">Verified Coupon Codes</span>, Instantly
+        </h1>
+
+        <p>
+          Discover thousands of working promo codes from top brands. Updated
+          daily. 100% free to use.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#featured" class="btn btn-primary">
+            Browse All Deals
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </a>
+          <a href="#categories" class="btn btn-secondary">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            Search Stores
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Coupons -->
+    <section id="featured" class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🔥 Hot Deals</div>
+        <h2 class="section-title">Today's Hottest Deals</h2>
+        <p class="section-subtitle">
+          Hand-picked offers that expire soon – grab them while they last!
+        </p>
+      </div>
+
+      <div class="coupon-grid">
+        <!-- Amazon -->
+        <div class="coupon-card fade-in">
+          <span class="badge badge-verified">✓ Verified</span>
+          <div class="store-logo">🛒</div>
+          <h3 class="coupon-title">20% OFF Electronics & Accessories</h3>
+          <p class="coupon-description">
+            Save 20% on select electronics including laptops, tablets, and smart
+            home devices. Minimum purchase $100.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">TECH20JAN</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Expires: January 31, 2026
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'TECH20JAN', 'Amazon')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+
+        <!-- Nike -->
+        <div class="coupon-card fade-in" style="animation-delay: 0.1s">
+          <span class="badge badge-hot">🔥 Hot Deal</span>
+          <div class="store-logo">👟</div>
+          <h3 class="coupon-title">Free Shipping on All Orders</h3>
+          <p class="coupon-description">
+            Get free standard shipping on any order, no minimum required. Valid
+            on sneakers, apparel, and gear.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">FREESHIP2026</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            ⏰ Limited Time Offer
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'FREESHIP2026', 'Nike')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+
+        <!-- Uber Eats -->
+        <div class="coupon-card fade-in" style="animation-delay: 0.2s">
+          <span class="badge badge-exclusive">⭐ Exclusive</span>
+          <div class="store-logo">🍔</div>
+          <h3 class="coupon-title">$15 OFF Your First Order</h3>
+          <p class="coupon-description">
+            New customers save $15 on orders of $25 or more. Valid at
+            participating restaurants.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">FEAST15</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Expires: January 25, 2026
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'FEAST15', 'Uber Eats')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+
+        <!-- Adobe -->
+        <div class="coupon-card fade-in" style="animation-delay: 0.3s">
+          <span class="badge badge-verified">✓ Verified</span>
+          <div class="store-logo">🎨</div>
+          <h3 class="coupon-title">25% OFF Annual Plans</h3>
+          <p class="coupon-description">
+            Save 25% on Creative Cloud All Apps annual subscription. Includes
+            Photoshop, Illustrator, Premiere Pro & more.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">CREATE25</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Expires: February 15, 2026
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'CREATE25', 'Adobe')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+
+        <!-- Booking.com -->
+        <div class="coupon-card fade-in" style="animation-delay: 0.4s">
+          <span class="badge badge-hot">🔥 Hot Deal</span>
+          <div class="store-logo">✈️</div>
+          <h3 class="coupon-title">$50 OFF Hotel Bookings Over $200</h3>
+          <p class="coupon-description">
+            Book your next getaway and save $50 on hotel stays worldwide. Valid
+            for bookings made by Feb 28.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">TRAVEL50</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Expires: February 28, 2026
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'TRAVEL50', 'Booking.com')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+
+        <!-- Best Buy -->
+        <div class="coupon-card fade-in" style="animation-delay: 0.5s">
+          <span class="badge badge-verified">✓ Verified</span>
+          <div class="store-logo">💻</div>
+          <h3 class="coupon-title">Extra 15% OFF Gaming Gear</h3>
+          <p class="coupon-description">
+            Level up your setup with 15% off gaming laptops, monitors, headsets,
+            and accessories. Limited stock available.
+          </p>
+          <div class="coupon-code-container">
+            <div class="coupon-code-label">Coupon Code</div>
+            <div class="coupon-code">GAME15</div>
+          </div>
+          <div class="coupon-expiry">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Expires: January 28, 2026
+          </div>
+          <button
+            class="copy-btn"
+            onclick="copyCode(this, 'GAME15', 'Best Buy')"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path
+                d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+              ></path>
+            </svg>
+            Copy Code
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🎯 Browse</div>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">
+          Find the perfect deals for what you're looking for
+        </p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="#" class="category-card fade-in">
+          <span class="category-icon">🛍️</span>
+          <h3 class="category-title">Fashion & Apparel</h3>
+          <p class="category-description">
+            Save up to 70% on clothing, shoes & accessories
+          </p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.1s">
+          <span class="category-icon">💻</span>
+          <h3 class="category-title">Electronics & Gadgets</h3>
+          <p class="category-description">
+            Latest tech deals and exclusive discounts
+          </p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.2s">
+          <span class="category-icon">🍕</span>
+          <h3 class="category-title">Food & Dining</h3>
+          <p class="category-description">
+            Delicious deals delivered to your door
+          </p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.3s">
+          <span class="category-icon">✈️</span>
+          <h3 class="category-title">Travel & Hotels</h3>
+          <p class="category-description">
+            Explore more, spend less on your next trip
+          </p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.4s">
+          <span class="category-icon">📱</span>
+          <h3 class="category-title">Software & Apps</h3>
+          <p class="category-description">Premium tools at discount prices</p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.5s">
+          <span class="category-icon">🏠</span>
+          <h3 class="category-title">Home & Garden</h3>
+          <p class="category-description">Transform your space for less</p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.6s">
+          <span class="category-icon">💄</span>
+          <h3 class="category-title">Beauty & Health</h3>
+          <p class="category-description">Look good, feel great, save money</p>
+        </a>
+
+        <a href="#" class="category-card fade-in" style="animation-delay: 0.7s">
+          <span class="category-icon">🎮</span>
+          <h3 class="category-title">Gaming & Entertainment</h3>
+          <p class="category-description">Level up your savings</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Popular Stores -->
+    <section
+      id="stores"
+      class="container"
+      style="
+        background: white;
+        margin: 0;
+        max-width: 100%;
+        padding: 4rem 1.5rem;
+      "
+    >
+      <div class="section-header fade-in">
+        <div class="section-badge">⭐ Popular</div>
+        <h2 class="section-title">Top Stores Everyone Loves</h2>
+        <p class="section-subtitle">1,200+ verified stores and counting</p>
+      </div>
+
+      <div style="max-width: 1280px; margin: 0 auto">
+        <div class="stores-grid">
+          <a href="#" class="store-card fade-in">
+            <div class="store-logo-large">🛒</div>
+            <span class="store-name">Amazon</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.05s">
+            <div class="store-logo-large">👟</div>
+            <span class="store-name">Nike</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.1s">
+            <div class="store-logo-large">🍔</div>
+            <span class="store-name">Uber Eats</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.15s">
+            <div class="store-logo-large">✈️</div>
+            <span class="store-name">Booking.com</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.2s">
+            <div class="store-logo-large">🎨</div>
+            <span class="store-name">Adobe</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.25s">
+            <div class="store-logo-large">👕</div>
+            <span class="store-name">ASOS</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.3s">
+            <div class="store-logo-large">🎯</div>
+            <span class="store-name">Target</span>
+          </a>
+
+          <a href="#" class="store-card fade-in" style="animation-delay: 0.35s">
+            <div class="store-logo-large">💻</div>
+            <span class="store-name">Best Buy</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">💡 Simple</div>
+        <h2 class="section-title">Get Discounts in 3 Simple Steps</h2>
+        <p class="section-subtitle">
+          Start saving in seconds – no signup required
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card fade-in">
+          <div class="step-number">1</div>
+          <div class="step-icon">🔍</div>
+          <h3 class="step-title">Browse</h3>
+          <p class="step-description">
+            Find the perfect deal from thousands of verified coupon codes across
+            all your favorite stores.
+          </p>
+        </div>
+
+        <div class="step-card fade-in" style="animation-delay: 0.2s">
+          <div class="step-number">2</div>
+          <div class="step-icon">📋</div>
+          <h3 class="step-title">Copy</h3>
+          <p class="step-description">
+            Click to instantly copy the promo code to your clipboard – no signup
+            required.
+          </p>
+        </div>
+
+        <div class="step-card fade-in" style="animation-delay: 0.4s">
+          <div class="step-number">3</div>
+          <div class="step-icon">💰</div>
+          <h3 class="step-title">Save</h3>
+          <p class="step-description">
+            Paste the code at checkout and watch your total drop. It's that
+            easy!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section container" style="max-width: 100%; margin: 0">
+      <div style="max-width: 1280px; margin: 0 auto; padding: 4rem 1.5rem">
+        <div class="section-header fade-in" style="color: white">
+          <div
+            class="section-badge"
+            style="background: rgba(255, 255, 255, 0.1); color: white"
+          >
+            🛡️ Trusted
+          </div>
+          <h2 class="section-title">Why Trust SiteName?</h2>
+          <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.8)">
+            Join over 500,000 smart shoppers saving every month
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-card fade-in">
+            <div class="trust-icon">✅</div>
+            <h3 class="trust-title">Verified Daily</h3>
+            <p class="trust-description">
+              Our team tests every code to ensure it works before you see it
+            </p>
+          </div>
+
+          <div class="trust-card fade-in" style="animation-delay: 0.1s">
+            <div class="trust-icon">🔒</div>
+            <h3 class="trust-title">100% Free</h3>
+            <p class="trust-description">
+              No hidden fees, no signup walls, just savings at your fingertips
+            </p>
+          </div>
+
+          <div class="trust-card fade-in" style="animation-delay: 0.2s">
+            <div class="trust-icon">⚡</div>
+            <h3 class="trust-title">Instant Access</h3>
+            <p class="trust-description">
+              Copy codes in one click, no waiting or complicated processes
+            </p>
+          </div>
+
+          <div class="trust-card fade-in" style="animation-delay: 0.3s">
+            <div class="trust-icon">👥</div>
+            <h3 class="trust-title">Community Driven</h3>
+            <p class="trust-description">
+              Over 500K shoppers save with us monthly and growing
+            </p>
+          </div>
+        </div>
+
+        <div class="trust-stats fade-in">
+          <p>Last updated: January 16, 2026 • 2,847 active coupons</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <h4>SiteName</h4>
+            <p style="color: rgba(255, 255, 255, 0.7); line-height: 1.6">
+              Your trusted source for verified coupon codes and exclusive deals
+              from top brands worldwide.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4>Categories</h4>
+            <ul class="footer-links">
+              <li><a href="#">Electronics</a></li>
+              <li><a href="#">Fashion</a></li>
+              <li><a href="#">Food & Dining</a></li>
+              <li><a href="#">Travel</a></li>
+              <li><a href="#">Software</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Submit a Coupon</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 SiteName. All rights reserved. Save smart, shop smarter.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
